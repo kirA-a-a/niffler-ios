@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "746853752B0CAE9700E48DFE"
-               BuildableName = "NifflerApp.app"
+               BuildableName = "Niffler.app"
                BlueprintName = "NifflerApp"
                ReferencedContainer = "container:Niffler.xcodeproj">
             </BuildableReference>
@@ -56,6 +56,16 @@
                ReferencedContainer = "container:Niffler.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "8929591230D5913F0038C7C3"
+               BuildableName = "FirstUiTests.xctest"
+               ReferencedContainer = "container:Niffler.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
@@ -73,7 +83,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "746853752B0CAE9700E48DFE"
-            BuildableName = "NifflerApp.app"
+            BuildableName = "Niffler.app"
             BlueprintName = "NifflerApp"
             ReferencedContainer = "container:Niffler.xcodeproj">
          </BuildableReference>
@@ -117,7 +127,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "746853752B0CAE9700E48DFE"
-            BuildableName = "NifflerApp.app"
+            BuildableName = "Niffler.app"
             BlueprintName = "NifflerApp"
             ReferencedContainer = "container:Niffler.xcodeproj">
          </BuildableReference>
